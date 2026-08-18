@@ -1,0 +1,110 @@
+/* index.css
+   Simple, beginner-friendly global styles for the whole app. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ----- Navbar ----- */
+.navbar {
+  background-color: #4a4ae0;
+  padding: 16px;
+  text-align: center;
+}
+
+.navbar h1 {
+  color: white;
+  margin: 0;
+  font-size: 24px;
+}
+
+/* ----- Expense Form ----- */
+.expense-form {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.expense-form input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.expense-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4a4ae0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.expense-form button:hover {
+  background-color: #3a3ac0;
+}
+
+/* ----- Expense List ----- */
+.expense-list {
+  margin-top: 20px;
+}
+
+.expense-item {
+  background-color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.expense-info p {
+  margin: 2px 0;
+}
+
+.expense-item button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.expense-item button:hover {
+  background-color: #c0392b;
+}
+
+/* ----- Total ----- */
+.total {
+  margin-top: 20px;
+  background-color: #4a4ae0;
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
